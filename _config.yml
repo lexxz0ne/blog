@@ -1,0 +1,37 @@
+title: Заметки бэкенд-разработчика
+description: О рынке труда, профессии и ИИ.
+lang: ru
+locale: ru_RU
+theme: minima
+url: https://lexxz0ne.github.io
+baseurl: /blog
+permalink: /posts/:title/
+
+minima:
+  date_format: "%d.%m.%Y"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/images/notebook.png
+        alt: Открытый блокнот с фиолетовой закладкой
+        width: 512
+        height: 512
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

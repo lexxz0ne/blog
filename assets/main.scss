@@ -1,0 +1,48 @@
+---
+---
+
+@import "minima";
+
+.site-nav:not(:has(.page-link)),
+.home .rss-subscribe {
+  display: none;
+}
+
+.site-header {
+  border-top-color: #37334b;
+}
+
+.blog-intro {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  margin: 0.75rem 0 2.5rem;
+}
+
+.blog-intro p {
+  color: #525669;
+  margin: 0.5rem 0 0;
+}
+
+.blog-heading {
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  font-weight: 650;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.blog-icon {
+  width: clamp(4.5rem, 16vw, 6.25rem);
+  height: auto;
+}
+
+.post-list > li {
+  border-top: 1px solid #e3e3ed;
+  padding-top: 0.75rem;
+}
+
+.post-link,
+.post-link:visited {
+  color: #514199;
+}

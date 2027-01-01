@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="30" viewBox="0 0 154 30" role="img" aria-label="Блог · Открыть">
+  <rect width="154" height="30" rx="4" fill="#49408d"/>
+  <path d="M4 0h54v30H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Z" fill="#242735"/>
+  <g fill="#fff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="29" y="19" letter-spacing="1">БЛОГ</text>
+    <text x="106" y="19" font-weight="700">ОТКРЫТЬ</text>
+  </g>
+</svg>
