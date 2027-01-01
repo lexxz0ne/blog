@@ -1,0 +1,33 @@
+---
+layout: default
+---
+
+<div class="home">
+  {{ content }}
+
+  {%- assign latest = site.posts.first -%}
+  {%- if latest -%}
+    {%- assign lead = latest.excerpt | strip_html | normalize_whitespace -%}
+    {%- assign lead = lead | default: latest.description | strip_html | normalize_whitespace -%}
+    <section class="featured-post" aria-labelledby="featured-post-title">
+      <p class="post-list-heading">Свежая заметка</p>
+      <h2 class="featured-post-title" id="featured-post-title">
+        <a class="post-link" href="{{ latest.url | relative_url }}">{{ latest.title | escape }}</a>
+      </h2>
+      {%- if lead != empty -%}
+        <p class="featured-post-intro">{{ lead | truncatewords: 32, '…' | escape_once }}</p>
+      {%- endif -%}
+    </section>
+  {%- endif -%}
+
+  {%- if site.posts.size > 1 -%}
+    <section aria-labelledby="post-archive-title">
+      <h2 class="post-list-heading" id="post-archive-title">{{ page.list_title | default: 'Статьи' | escape }}</h2>
+      <ul class="post-list">
+        {%- for post in site.posts offset:1 -%}
+          <li><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+        {%- endfor -%}
+      </ul>
+    </section>
+  {%- endif -%}
+</div>
