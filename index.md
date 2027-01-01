@@ -12,6 +12,10 @@ list_title: Статьи
       <span aria-current="page"><img src="{{ '/assets/badges/home.svg' | relative_url }}" width="106" height="30" alt="Главная"></span>
       <a href="{{ '/feed.xml' | relative_url }}"><img src="{{ '/assets/badges/rss.svg' | relative_url }}" width="127" height="30" alt="Подписаться по RSS"></a>
       <a href="{{ '/sitemap.xml' | relative_url }}"><img src="{{ '/assets/badges/sitemap.svg' | relative_url }}" width="144" height="30" alt="Sitemap — карта сайта в XML"></a>
+      <span class="blog-count">
+        <span>Записи</span>
+        <span>{{ site.posts.size }}</span>
+      </span>
     </nav>
   </div>
 </div>
