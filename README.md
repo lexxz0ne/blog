@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://lexxz0ne.github.io/blog/"><img src="assets/badges/blog.svg" alt="Открыть блог"></a>
   <a href="https://lexxz0ne.github.io/blog/feed.xml"><img src="assets/badges/rss.svg" alt="Подписаться по RSS"></a>
+  <a href="https://github.com/lexxz0ne/blog/actions/workflows/pages/pages-build-deployment"><img src="https://img.shields.io/github/deployments/lexxz0ne/blog/github-pages?label=GitHub%20Pages&amp;labelColor=242735&amp;style=for-the-badge" height="30" alt="Статус публикации GitHub Pages"></a>
 </p>
 
 Статьи хранятся в Markdown. Создай файл `_posts/YYYY-MM-DD-slug.md` и укажи метаданные статьи в начале файла.
