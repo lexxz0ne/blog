@@ -37,6 +37,26 @@
   height: auto;
 }
 
+.blog-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.blog-badges a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+}
+
+.blog-badges img {
+  display: block;
+  height: 30px;
+  width: auto;
+}
+
 .post-list-heading {
   color: #525669;
   font-size: 0.875rem;
